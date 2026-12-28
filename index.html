@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"
+  />
+  <title>Infinity Draw</title>
+  <link rel="stylesheet" href="style.css" />
+  <body>
+    <canvas id="paper" aria-label="Infinite drawing canvas"></canvas>
+    <header>
+      <div class="bar brand">
+        <svg width="39" height="28" viewBox="0 0 44 28">
+          <path
+            d="M22 14 C16 6 14 4 10 4 C-1 4 -1 24 10 24 C18 24 26 4 34 4 C45 4 45 24 34 24 C30 24 27 21 22 14"
+            fill="none"
+            stroke="#5355ee"
+            stroke-width="5"
+          /></svg
+        >Infinity Draw
+      </div>
+      <div class="bar file">
+        <button id="file" title="Canvas menu">
+          Alpine Echo <i data-i="down"></i>
+        </button>
+        <div id="menu" class="panel" hidden>
+          <button id="blank">New blank canvas</button
+          ><button id="sample">Open Alpine Echo</button
+          ><button id="last">Find last stroke</button
+          ><button id="rename">Rename canvas</button
+          ><button id="grid">Hide dot grid</button
+          ><button id="help">Controls &amp; credits</button>
+        </div>
+      </div>
+      <div class="bar history">
+        <button id="undo" title="Undo (Ctrl Z)" data-i="undo"></button
+        ><button id="redo" title="Redo (Ctrl Shift Z)" data-i="redo"></button>
+      </div>
+      <button id="export" data-i="save" title="Export view as PNG">
+        Export
+      </button>
+    </header>
+    <div id="tools" class="bar panel">
+      <button data-tool="pen" data-i="pen" title="Pen (P)"></button>
+      <button data-tool="erase" data-i="erase" title="Eraser (E)"></button>
+      <button
+        data-tool="hand"
+        data-i="hand"
+        title="Pan (H or hold Space)"
+      ></button>
+      <button data-tool="orbit" data-i="cube" title="Rotate plane (R)"></button>
+      <hr />
+      <button
+        id="home"
+        data-i="home"
+        title="Return to starting view (0)"
+      ></button>
+    </div>
+    <div id="palette" class="bar panel">
+      <div id="colors" class="bar"></div>
+      <label title="Custom color"
+        ><input type="color" id="custom" aria-label="Custom color"
+      /></label>
+      <span></span>
+      <div class="dot"></div>
+      <input
+        type="range"
+        min="1"
+        max="32"
+        value="4"
+        id="size"
+        aria-label="Brush width"
+      /><output>4 px</output>
+    </div>
+    <button id="dive" class="panel" data-i="dive">Dive deeper</button>
+    <div id="zoom" class="bar panel">
+      <button id="minus" data-i="minus" title="Zoom out"></button
+      ><button id="percent" title="Reset view">100%</button
+      ><button id="plus" data-i="plus" title="Zoom in"></button>
+    </div>
+    <dialog>
+      <button id="close">×</button>
+      <h2>Infinity Draw</h2>
+      <p>
+        Scroll or pinch to zoom toward a point. Drag with Space held or use two
+        fingers to pan. Choose the cube and drag to tilt the canvas. Press 0 to
+        return home.
+      </p>
+      <p>
+        Use P for pen, E for eraser, H for hand and R to rotate. Use Ctrl or ⌘
+        with Z to undo, and Shift to redo.
+      </p>
+      <p>
+        Your work saves in this browser. Export captures the current view
+        without the grid.
+      </p>
+      <a href="https://github.com/WebWalker3D/Infinity-Draw"
+        >Infinity Draw by Blaine Bouvier</a
+      >
+    </dialog>
+    <div id="notice" hidden></div>
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
