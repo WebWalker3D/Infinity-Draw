@@ -44,6 +44,8 @@ try {
         : v,
     ) || doc;
 } catch {}
+// Reopen the full landscape after exploring it, but preserve edited views.
+if (doc.sample && !doc.strokes.length) doc.view = fresh(true).view;
 let view = doc.view;
 function save() {
   clearTimeout(saveTimer);
@@ -316,6 +318,7 @@ for (const id of ["blank", "sample"])
     select("pen");
     update();
   };
+$("new").onclick = () => $("blank").click();
 $("last").onclick = () => {
   const s = doc.strokes.at(-1);
   if (!s) return;

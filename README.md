@@ -1,6 +1,10 @@
 # Infinity Draw
 
+[Open Infinity Draw](https://webwalker3d.github.io/Infinity-Draw/)
+
 Draw inside the gaps between your strokes. Each new line starts at the brush width you see on screen, even when you are thousands of zoom steps from the starting view.
+
+GitHub Pages publishes the repository root on every push to `main`. New visitors start with Alpine Echo. Choosing **New drawing** opens a blank canvas that persists across reloads. Use the canvas menu to reopen Alpine Echo.
 
 ## Run locally
 
@@ -8,7 +12,7 @@ With Python 3 installed, run `python3 -m http.server 8080 --bind 127.0.0.1` from
 
 ## Try it
 
-1. Choose **Dive deeper** to visit the little landscape in the cabin window. Repeat to explore four scales, or choose **Alpine Echo → New blank canvas**.
+1. Choose **Dive deeper** to visit the little landscape in the cabin window. Repeat to explore four scales, or choose **New drawing**.
 2. Draw two lines. Scroll over the gap or pinch to zoom into it, then draw something smaller. Zoom has no preset upper or lower limit.
 3. Hold Space and drag, use the middle mouse button, or pan with two fingers. Choose the cube and drag to tilt and rotate the drawing plane.
 4. Press **0** to return home. Use **Find last stroke** in the canvas menu to return to the end of your latest mark at its original drawing scale.

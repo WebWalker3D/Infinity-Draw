@@ -354,3 +354,23 @@ dialog::backdrop {
     bottom: 85px;
   }
 }
+#new {
+  padding: 0 12px;
+  color: #4745ca;
+  background: #eeeeff;
+}
+#new:hover {
+  background: #e1e1ff;
+}
+@media (max-width: 580px) {
+  #new {
+    font-size: 0;
+    gap: 0;
+    padding: 0;
+  }
+}
+@media (max-width: 365px) {
+  .brand {
+    display: none;
+  }
+}
